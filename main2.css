@@ -1,0 +1,58 @@
+body{
+    background-image: url("dengiz.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    color: white;
+}
+* {
+    color: white;
+}
+.a1{
+    width: 500px;
+    height: 250px;
+    /* border: 1px solid black; */
+    margin: auto;
+    background-color: rgba(135, 130, 130, 0.395);
+    margin-top: 80px;
+    padding: 20px;
+    
+}
+.IT{
+    text-align: center;
+    font-size: 25px;
+    font-weight: 500;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 40px;
+}
+.h1{
+    text-align: center;
+}
+
+.bt{
+    width: 250px;
+    height: 60px;
+    background-color: grey;
+    border-radius: 30px;
+    border: 0;
+    margin-left: 130px;
+    margin-top: 20px;
+    font-size: 25px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.bt > a{
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.bt1{
+    width: 150px;
+    height: 30px;
+    background-color: gray;
+    border-radius: 15px;
+    border: 0;
+    margin-left: 100px;
+    margin-top: 50px;
+}
